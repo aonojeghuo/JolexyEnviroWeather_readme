@@ -30,8 +30,10 @@ By seamlessly unifying real-time meteorological forecasting, hydrometric telemet
 
 ## About Jolexy Environmental
 
-**Jolexy Environmental** is an Edmonton-based consulting firm specializing in applied spatial data science, earth observation, and environmental risk intelligence. Led by principal consultants Ajoke and Alex, we engineer dynamic, state-of-the-art decision-support systems—like the JolexyEnviroWeather dashboard—to help organizations navigate complex environmental challenges.
+**Jolexy Environmental** is an Edmonton based consultancy specializing in geospatial data science, earth observation analytics, and environmental risk intelligence. Led by Ajoke Onojeghuo, an environmental scientist and published researcher with deep experience in climate health vulnerability, disaster risk assessment, and geospatial modeling, the firm provides rigorous, evidence based analysis for complex environmental challenges.
 
-Whether conducting rigorous Hazard, Risk, and Vulnerability Assessments (HRVA), leveraging GeoAI for climate monitoring, or building bespoke visual analytics tools, we transform massive spatial datasets into actionable, science-based insights. 
+Our work combines satellite data, climate projections, real time environmental indicators, and spatial risk modeling to help organizations understand changing conditions and their implications for people, infrastructure, and ecosystems. We support clients who require defensible, data driven insight for HRVAs, emergency planning, and climate adaptation.
+
+Whether assessing exposure, modeling cascading impacts, or translating technical findings for mixed audiences, Jolexy Environmental delivers the analytical depth and practical clarity needed to strengthen community resilience and inform strategic decision making.
 
 **Learn More:** [jolexyenviro.com](https://jolexyenviro.com/)
